@@ -1,31 +1,46 @@
-# Smart Inventory System
+# Enterprise Smart Inventory & Asset System
 
-A Python-based Smart Inventory Management System using Object-Oriented Programming.
+A Python 3 console application demonstrating Object-Oriented Programming.
 
 ## Features
-- Add inventory items
-- View all items
-- Search items by title
-- Remove items
-- Display item details by ID
-- JSON data persistence
+- Abstract `LibraryItem` base class using `abc.ABC`
+- `Book`, `Magazine`, and `DigitalMedia` subclasses
+- Encapsulation with double-underscore attributes
+- `@property` and setters for validated attributes
+- Polymorphic `display_info()` methods
+- Dunder methods: `__str__`, `__len__`, `__repr__`, `__eq__`
+- Add, list, search, and remove inventory items
+- JSON persistence in `inventory.json`
 
-## Technologies Used
-- Python
-- Object-Oriented Programming (OOP)
-- Abstract Base Classes
-- Encapsulation
-- Inheritance
-- Polymorphism
-- JSON
+## Project structure
 
-## Project Files
-- main.py
-- library_item.py
-- inventory.py
-- README.md
+```text
+smart_inventory_system/
+├── main.py
+├── library_item.py
+├── inventory.py
+└── README.md
+```
 
-## How to Run
+## Requirements
+Python 3.9 or newer. No third-party packages are required.
+
+## Run
+
+Open a terminal in this folder and run:
 
 ```bash
-py main.py
+python main.py
+```
+
+The application creates `inventory.json` automatically when an item is saved.
+
+## OOP concepts demonstrated
+| Concept | Implementation |
+|---|---|
+| Abstraction | `LibraryItem(ABC)` and abstract methods |
+| Inheritance | `Book`, `Magazine`, `DigitalMedia` |
+| Encapsulation | Private attributes such as `__title` |
+| Properties | Validated `title` and `year` setters |
+| Polymorphism | Each subclass overrides `display_info()` |
+| Dunder methods | `__str__`, `__len__`, `__repr__`, `__eq__` |
